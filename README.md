@@ -1,4 +1,4 @@
-<img src="logo-ecocoleta.png" alt="Logotipo EcoColeta" style="width: 60%; height: auto;">
+<img src="logo-ecocoleta.png" alt="Logotipo EcoColeta" style="width: 60%; height: auto;" align="center">
 
 # EcoColeta  - **Conectando pessoas, preservando o futuro.**
 
