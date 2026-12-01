@@ -42,6 +42,11 @@ Projeto_catadores/ <br>
 ## Objetivo
 Apoiar a conexão entre catadores/cooperativas e geradores de materiais recicláveis, além de organizar informações básicas sobre coletas.
 
+### Alinhamento aos Objetivos de Desenvolvimento Sustentável (ODS)
+O projeto EcoColeta está alinhado principalmente aos ODS 8 (Trabalho Decente e Crescimento Econômico), 11 (Cidades e Comunidades Sustentáveis) e 12 (Consumo e Produção Responsáveis), ao propor uma solução tecnológica para melhorar a organização, a eficiência e a segurança da coleta de materiais recicláveis. 
+A iniciativa busca valorizar e profissionalizar o trabalho dos catadores, contribuir para a gestão adequada dos resíduos e incentivar a economia circular. 
+Também se relaciona aos ODS 3 (Saúde e Bem-Estar), pela busca da redução do esforço físico e dos riscos ocupacionais, e 13 (Ação Contra a Mudança Global do Clima), pelo incentivo a práticas mais sustentáveis.
+
 ### Requisitos funcionais propostos
 - RF01 — Cadastrar catadores e cooperativas.
 - RF02 — Cadastrar pontos geradores (residências, condomínios, comércios e instituições).
