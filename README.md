@@ -147,6 +147,16 @@ Para a primeira versão do EcoColeta, os achados sustentam priorizar:
 
 Os indicadores só devem ser divulgados após coleta e validação de dados reais.
 
+## Documentação técnica e modelagem
+- [Casos de uso (3)](modelagem/casos-de-uso.md)
+- [Diagrama UML de classes](modelagem/diagrama-classes.md)
+- [Diagrama entidade-relacionamento (25 tabelas)](modelagem/der.md)
+- [Dicionário de dados](modelagem/dicionario-dados.md)
+- [Script SQL PostgreSQL](database/ecocoleta.sql)
+- [Índice da documentação técnica](modelagem/README.md)
+
+> A modelagem é uma especificação proposta. O site/protótipo continua estático; banco, API, autenticação e GPS ainda exigem implementação.
+
 ## Protótipo | Figma
 https://www.figma.com/design/k0hx6Nax6tujzOaLU9kdP9/EcoColeta-%E2%80%94-Prot%C3%B3tipo-do-Sistema?node-id=0-1&p=f&t=pGSn6Ti7o1rsylFo-0
 
