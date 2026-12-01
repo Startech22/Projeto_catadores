@@ -1,24 +1,24 @@
-<img src="logo-ecocoleta.png" alt="Logotipo EcoColeta" style="width: 50%; height: auto;">
+<img src="logo-ecocoleta.png" alt="Logotipo EcoColeta" style="width: 60%; height: auto;">
 
 # EcoColeta  - **Conectando pessoas, preservando o futuro.**
 
 Portfólio público do Projeto Interdisciplinar I — Gestão da Tecnologia da Informação (2026.02).  
-- **Integrante:** Alessandra Ribas.  
-- **Instituição:** Instituto Federal do Paraná (IFPR) — Campus Pinhais.
+>- **Integrante:** Alessandra Ribas.  
+>- **Instituição:** Instituto Federal do Paraná (IFPR) — Campus Pinhais.
 
-## Conteúdo
+### Conteúdo
 - `index.html`: página pública do projeto.
 - `assets/logo-ecocoleta.png`: logotipo e identidade visual.
 - `docs/`: requisitos, arquitetura, instalação, evolução e resultados da pesquisa.
 - `pesquisa/`: relatório em PDF e gráfico de indicadores.
 
-## Identidade visual
+### Identidade visual
 A identidade utiliza tons de verde para comunicar sustentabilidade, reciclagem e conexão com a natureza, com elementos gráficos que remetem ao trabalho dos catadores e à paisagem urbana.
 
-## Publicação
+### Publicação
 Consulte: https://startech22.github.io/Projeto_catadores/
 
-## Estrutura 
+# Estrutura 
 
 Projeto_catadores/ <br>
 ├── docs/<br>
@@ -42,7 +42,7 @@ Projeto_catadores/ <br>
 ## Objetivo
 Apoiar a conexão entre catadores/cooperativas e geradores de materiais recicláveis, além de organizar informações básicas sobre coletas.
 
-## Requisitos funcionais propostos
+### Requisitos funcionais propostos
 - RF01 — Cadastrar catadores e cooperativas.
 - RF02 — Cadastrar pontos geradores (residências, condomínios, comércios e instituições).
 - RF03 — Registrar solicitações e oportunidades de coleta.
@@ -51,40 +51,38 @@ Apoiar a conexão entre catadores/cooperativas e geradores de materiais reciclá
 - RF06 — Registrar tipo, peso/quantidade e valor dos materiais.
 - RF07 — Consultar histórico e relatórios simples.
 
-## Requisitos não funcionais propostos
+### Requisitos não funcionais propostos
 - RNF01 — Interface simples, responsiva e acessível em celulares.
 - RNF02 — Proteger dados pessoais e restringir acesso conforme perfil.
 - RNF03 — Utilizar linguagem clara e orientações objetivas.
 - RNF04 — Manter registros consistentes e permitir correção de informações.
 - RNF05 — Considerar conectividade limitada e condições reais de uso.
 
-## Observação
-Os requisitos são propostas iniciais e devem ser priorizados e validados diretamente com catadores e cooperativas antes da implementação.
+> Os requisitos são propostas iniciais e devem ser priorizados e validados diretamente com catadores e cooperativas antes da implementação.
 
 # Arquitetura e estado atual
 
-## Visão proposta
+### Visão proposta
 1. Interface web responsiva para os participantes.
 2. Camada de aplicação para cadastro, solicitações, coletas e relatórios.
 3. Serviço de dados com autenticação e controle de acesso.
 4. Integrações futuras, se justificadas: mapas/geolocalização e notificações.
 
-## Estado deste repositório
+### Estado deste repositório
 - `index.html`: página pública/portfólio acadêmico.
 - `assets/logo-ecocoleta.png`: identidade visual.
 - `pesquisa/`: relatório e indicadores da pesquisa exploratória.
 - `docs/`: documentação do projeto.
 
-## Limitações
-Este pacote não contém backend, banco de dados, autenticação, GPS real ou sincronização. A arquitetura acima é uma visão de evolução, não uma descrição de funcionalidades já entregues.
+> A arquitetura acima é uma visão de evolução, não uma descrição de funcionalidades já entregues.
 
-# Pesquisa e validação com potenciais usuários — EcoColeta
+# Pesquisa e validação com potenciais usuários
+
+### Metodologia:
 
 Foi aplicado um questionário para compreender a percepção da população sobre o trabalho dos catadores e identificar oportunidades de aplicação de tecnologia e logística. A pesquisa reuniu 134 respostas, entre **25/08/2026 e 01/10/2026**.
 
-Os resultados representam as percepções das pessoas que responderam ao questionário, não devem ser tratados como amostra estatisticamente representativa de toda a população. 
-
-## Principais indicadores
+> Os resultados representam as percepções das pessoas que responderam ao questionário, não devem ser tratados como amostra estatisticamente representativa de toda a população. 
 
 ### Problemas mais citados:
 - 81,3% As condições precárias de trabalho.
@@ -117,9 +115,9 @@ Os resultados representam as percepções das pessoas que responderam ao questio
 ### Profissionalização dos catadores
 A média de apoio à profissionalização dos catadores com tecnologia foi de **4,43** em uma escala de **1 a 5**. 
 
-Os resultados indicam aceitação potencial da proposta e ajudam a orientar as funcionalidades iniciais do EcoColeta. Entretanto, será necessário validar a solução diretamente com catadores e cooperativas, considerando suas condições de acesso, necessidades e rotinas de trabalho.
+> Os resultados indicam aceitação potencial da proposta e ajudam a orientar as funcionalidades iniciais do EcoColeta. Entretanto, será necessário validar a solução diretamente com catadores e cooperativas, considerando suas condições de acesso, necessidades e rotinas de trabalho.
   
-## Interpretação para o projeto
+# Interpretação para o projeto
 Os resultados reforçam a pertinência de uma solução que conecte catadores/cooperativas a geradores de recicláveis e organize os fluxos de coleta. As dificuldades mais percebidas — condições precárias, baixa remuneração, falta de apoio institucional, transporte e logística — apontam para a necessidade de uma abordagem que vá além de um simples aplicativo de agendamento.
 
 Para a primeira versão do EcoColeta, os achados sustentam priorizar:
@@ -138,16 +136,16 @@ Para a primeira versão do EcoColeta, os achados sustentam priorizar:
 6. Avaliar segurança, privacidade, acessibilidade e viabilidade de manutenção.
 7. Medir resultados com indicadores definidos em conjunto com os participantes.
 
-## Indicadores possíveis
+# Indicadores possíveis
 - Solicitações de coleta registradas e atendidas.
 - Tempo entre solicitação e atendimento.
 - Quantidade e tipos de materiais registrados.
 - Participantes ativos e pontos cadastrados.
 - Satisfação e facilidade de uso relatadas pelos catadores.
 
-Os indicadores só devem ser divulgados após coleta e validação de dados reais.
+> Os indicadores só devem ser divulgados após coleta e validação de dados reais.
 
-## Documentação técnica e modelagem
+# Documentação técnica e modelagem
 - [Casos de uso (3)](modelagem/casos-de-uso.md)
 - [Diagrama UML de classes](modelagem/diagrama-classes.md)
 - [Diagrama entidade-relacionamento (25 tabelas)](modelagem/der.md)
@@ -157,6 +155,6 @@ Os indicadores só devem ser divulgados após coleta e validação de dados reai
 
 > A modelagem é uma especificação proposta. O site/protótipo continua estático; banco, API, autenticação e GPS ainda exigem implementação.
 
-## Protótipo | Figma
+# Protótipo | Figma
 https://www.figma.com/design/k0hx6Nax6tujzOaLU9kdP9/EcoColeta-%E2%80%94-Prot%C3%B3tipo-do-Sistema?node-id=0-1&p=f&t=pGSn6Ti7o1rsylFo-0
 
