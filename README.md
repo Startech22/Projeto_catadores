@@ -5,7 +5,7 @@
 **Conectando pessoas, preservando o futuro.**
 
 Portfólio público do Projeto Interdisciplinar I — Gestão da Tecnologia da Informação (2026.02).  
-**Integrante informada:** Alessandra Ribas.  
+**Integrante:** Alessandra Ribas.  
 **Instituição:** Instituto Federal do Paraná (IFPR) — Campus Pinhais.
 
 ## Conteúdo
@@ -21,6 +21,7 @@ A identidade utiliza tons de verde para comunicar sustentabilidade, reciclagem e
 O site distingue a proposta do que está efetivamente implementado. Os resultados da pesquisa são exploratórios (134 respostas) e não devem ser tratados como amostra representativa de toda a população. A validação direta com catadores e cooperativas ainda é necessária.
 
 ## Publicação
-Consulte [`docs/instalacao.md`](docs/instalacao.md) para publicar gratuitamente com GitHub Pages.
+Consulte [`docs/instalacao.md`](docs/instalacao.md).
 
-
+## Protótipo | Figma
+https://www.figma.com/design/k0hx6Nax6tujzOaLU9kdP9/EcoColeta-%E2%80%94-Prot%C3%B3tipo-do-Sistema?node-id=0-1&p=f&t=pGSn6Ti7o1rsylFo-0
