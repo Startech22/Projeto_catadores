@@ -23,5 +23,24 @@ O site distingue a proposta do que está efetivamente implementado. Os resultado
 ## Publicação
 Consulte [`docs/instalacao.md`](docs/instalacao.md).
 
+## Estrutura 
+</>
+Projeto_catadores/
+├── docs/
+│   ├── casos-de-uso/
+│   │   ├── UC01-cadastros.md
+│   │   ├── UC02-coletas.md
+│   │   └── UC03-materiais-relatorios.md
+│   ├── diagramas/
+│   │   ├── casos-de-uso.png
+│   │   ├── diagrama-classes.png
+│   │   └── diagrama-der.png
+│   ├── modelo-dados/
+│   │   ├── modelo.sql
+│   │   └── dicionario-dados.md
+│   ├── requisitos.md
+│   └── arquitetura.md
+└── README.md
+
 ## Protótipo | Figma
 https://www.figma.com/design/k0hx6Nax6tujzOaLU9kdP9/EcoColeta-%E2%80%94-Prot%C3%B3tipo-do-Sistema?node-id=0-1&p=f&t=pGSn6Ti7o1rsylFo-0
